@@ -23,3 +23,10 @@
 >注意：如果不定义 rich，不能指定文字块的 width 和 height。
 
 ### 重点关注的是哪些属性上可以使用？
+1. title
+   * title.textStyle.rich 
+   * title.subtextStyle.rich
+   
+
+
+
