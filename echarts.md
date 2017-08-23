@@ -1,4 +1,4 @@
-v3.7.0
+###v3.7.0
 之富文本标签。
 新特性：
 *能够定制文本块整体的样式（如背景、边框、阴影等）、位置、旋转等。
@@ -10,7 +10,7 @@ v3.7.0
 ###echarts 提供了丰富的文本标签配置项，包括：
 
 字体基本样式设置：fontStyle、fontWeight、fontSize、fontFamily。
-*文字颜色：color。
+* 文字颜色：color。
 *文字描边：textBorderColor、textBorderWidth。
 *文字阴影：textShadowColor、textShadowBlur、textShadowOffsetX、textShadowOffsetY。
 *文本块或文本片段大小：lineHeight、width、height、padding。
