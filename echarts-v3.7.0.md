@@ -22,3 +22,4 @@
 可以在各处的 rich 属性中定义文本片段样式。例如 series-bar.label.normal.rich
 >注意：如果不定义 rich，不能指定文字块的 width 和 height。
 
+### 重点关注的是哪些属性上可以使用？
